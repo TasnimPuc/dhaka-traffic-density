@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/dhaka-traffic-density",
     "url": "https://github.com/TasnimPuc/dhaka-traffic-density",
-    "generated": "2026-11-27T15:39Z",
+    "generated": "2026-11-30T04:44Z",
     "window_days": 90,
     "description": "Dhaka traffic density analyzer: YOLO11 fine-tuned on Dhaka-AI (rickshaw, CNG, leguna\u2026) + ByteTrack counting, congestion score & heatmap, Gradio demo",
     "topics": [
@@ -24,10 +24,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-26T04:51:20Z",
-    "pushed": "2026-11-27T15:38:56Z",
-    "days_since_push": 0.0,
-    "commits_window": 4,
-    "commits_year": 4,
+    "pushed": "2026-11-27T15:39:30Z",
+    "days_since_push": 2.54,
+    "commits_window": 5,
+    "commits_year": 5,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -58,7 +58,7 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 4,
+    "ci_runs": 5,
     "ci_success_rate": 1.0,
     "releases": 0,
     "last_release": null,
@@ -67,11 +67,11 @@
     "api_calls": 21
   },
   "health": {
-    "score": 52,
+    "score": 53,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 18.4,
+        "score": 19.0,
         "max": 25
       },
       "community": {
